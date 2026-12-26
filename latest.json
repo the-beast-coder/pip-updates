@@ -1,0 +1,10 @@
+{
+ "build": 5,
+ "version": "0.1.5",
+ "minShell": 1,
+ "sha256": "f4cc7670135851e2f1b03c01e02cc9f806ed30fae9507a02f41045c6f8f2268e",
+ "sig": "PMFt501I+BFn5pCPd9NjEqDkTOPrEkFG0t30UslxVIhedE/Uyg3AThNT9dPExH/BGOznXUsAP3cOM7yrFXOvAg==",
+ "file": "bundle-5.json.gz",
+ "notes": "First update through the new channel (same features as installer 0.1.4)",
+ "date": "2026-12-26"
+}
