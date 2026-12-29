@@ -1,10 +1,10 @@
 {
- "build": 5,
- "version": "0.1.5",
+ "build": 6,
+ "version": "0.1.6",
  "minShell": 1,
- "sha256": "f4cc7670135851e2f1b03c01e02cc9f806ed30fae9507a02f41045c6f8f2268e",
- "sig": "PMFt501I+BFn5pCPd9NjEqDkTOPrEkFG0t30UslxVIhedE/Uyg3AThNT9dPExH/BGOznXUsAP3cOM7yrFXOvAg==",
- "file": "bundle-5.json.gz",
- "notes": "First update through the new channel (same features as installer 0.1.4)",
- "date": "2026-12-26"
+ "sha256": "015c683529ffa2b841b6ae20c9c1652528fe8edff37468b06f33cde669add509",
+ "sig": "rgVm8vxij5I6UtShLEVU5t7yOTrN/18JAZl8HmfTOZMId+kHdbcYWaDzj362fmGHFIm6GeQaYF9mgtyTx2lNAw==",
+ "file": "bundle-6.json.gz",
+ "notes": "New report format (Claude chooses the form; to the point; labelled diagrams and marked screenshots) and one-step hand-off of all pictures",
+ "date": "2026-12-29"
 }
